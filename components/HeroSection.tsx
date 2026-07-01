@@ -157,7 +157,7 @@ function HeroMobile() {
       <div className="mx-4 overflow-hidden rounded-2xl">
         <div className="relative aspect-[4/3] w-full">
           <Image
-            src="/images/hero-property.jpg"
+            src="/images/hero-property.png"
             alt="A sleek contemporary residential property"
             fill
             priority

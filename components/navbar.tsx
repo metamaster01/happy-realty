@@ -55,7 +55,7 @@ export default function Navbar() {
           {/* Logo — centre */}
           <Link
             href="/"
-            className="absolute left-1/2 -translate-x-1/2 select-none"
+            className="absolute left-1/2 -translate-x-1/2 select-none hidden lg:flex"
           >
             <span className="font-display text-xl tracking-wider text-white sm:text-2xl">
               <span className="font-display font-bold">HAPPY</span>
