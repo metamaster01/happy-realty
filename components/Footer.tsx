@@ -81,10 +81,10 @@ export default function Footer() {
         <div data-footer-fade>
           <p className="font-sans text-sm text-white/60">Business Inquires</p>
           <a
-            href="mailto:hello@happyrealty.com"
+            href="mailto:sales.happyproptech@gmail.com"
             className="font-display mt-3 block text-xl tracking-wide text-white transition-colors hover:text-orange-400 sm:text-2xl"
           >
-            HELLO@HAPPYREALTY.COM
+            sales.happyproptech@gmail.com
           </a>
           <a
             href="tel:+917261133430"
@@ -96,13 +96,13 @@ export default function Footer() {
 
         <div className="flex gap-16 sm:gap-20">
           <div data-footer-fade>
-            <p className="font-sans text-sm text-white/60">Useful Links</p>
+            <p className="font-sans text-base text-white/60">Useful Links</p>
             <ul className="mt-4 space-y-2.5">
               {USEFUL_LINKS.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="font-display text-sm tracking-wide text-white/90 transition-colors hover:text-orange-400"
+                    className="font-display text-base tracking-wider text-white/90 transition-colors hover:text-orange-400"
                   >
                     {link.label.toUpperCase()}
                   </Link>
@@ -112,7 +112,7 @@ export default function Footer() {
           </div>
 
           <div data-footer-fade>
-            <p className="font-sans text-sm text-white/60">Social</p>
+            <p className="font-sans  text-base text-white/60">Social</p>
             <ul className="mt-4 space-y-2.5">
               {SOCIAL_LINKS.map((link) => (
                 <li key={link.label}>
@@ -120,7 +120,7 @@ export default function Footer() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-display text-sm tracking-wide text-white/90 transition-colors hover:text-orange-400"
+                    className="font-display text-base tracking-wider text-white/90 transition-colors hover:text-orange-400"
                   >
                     {link.label.toUpperCase()}
                   </Link>
@@ -169,6 +169,11 @@ export default function Footer() {
           <span className="outline-text-orange">HAPPY</span>{" "}
           <span className="outline-text-cream">REALTY</span>
         </span>
+      </div>
+
+      <hr />
+      <div className="mx-auto max-w-7xl px-6 py-4 text-center text-sm text-white/50 sm:px-12">
+        &copy; {new Date().getFullYear()} <a href="https://metamaster.in" className="font-semibold">MetaMaster</a> | All rights reserved.
       </div>
 
       {/* Outline-text utility — fill transparent, stroke colored. Move to globals.css if preferred. */}

@@ -118,10 +118,10 @@ export default function ContactSection() {
           <div data-contact-fade className="mt-8">
             <p className="font-sans text-sm text-neutral-500">Business Inquires</p>
             <a
-              href="mailto:hello@happyrealty.com"
+              href="mailto:sales.happyproptech@gmail.com"
               className="font-display mt-2 block text-lg tracking-wide text-emerald-950 hover:text-orange-600"
             >
-              HELLO@HAPPYREALTY.COM
+              sales.happyproptech@gmail.com
             </a>
             <a
               href="tel:+917261133430"

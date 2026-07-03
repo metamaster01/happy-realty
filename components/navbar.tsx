@@ -2,6 +2,7 @@
 
 import { useRef, useLayoutEffect, useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
@@ -45,7 +46,7 @@ export default function Navbar() {
               <Link
                 key={l.label}
                 href={l.href}
-                className="font-sans text-[13px] font-medium text-white/80 transition-colors hover:text-white"
+                className="font-sans text-[16px] font-medium text-white/80 transition-colors hover:text-white"
               >
                 {l.label}
               </Link>
@@ -53,22 +54,33 @@ export default function Navbar() {
           </nav>
 
           {/* Logo — centre */}
+
+          
           <Link
             href="/"
-            className="absolute left-1/2 -translate-x-1/2 select-none hidden lg:flex"
+            className="absolute left-1/2 -translate-x-1/2 select-none hidden lg:flex items-center"
           >
-            <span className="font-display text-xl tracking-wider text-white sm:text-2xl">
-              <span className="font-display font-bold">HAPPY</span>
-              <span className="font-display opacity-80">REALTY</span>
-            </span>
+            <Image
+              src="/logo.png"
+              alt="Happy Realty"
+              width={260}
+              height={86}
+              className="w-auto h-16 sm:h-18"
+              priority
+            />
           </Link>
 
           {/* Mobile logo — left when hamburger is present */}
+
           <Link href="/" className="lg:hidden">
-            <span className="font-display text-lg tracking-wider text-white">
-              <span className="font-bold">HAPPY</span>
-              <span className="opacity-80">REALTY</span>
-            </span>
+            <Image
+              src="/logo.png"
+              alt="Happy Realty"
+              width={180}
+              height={60}
+              className="w-auto h-14 sm:h-16"
+              priority
+            />
           </Link>
 
           {/* CTA — right (desktop) */}
