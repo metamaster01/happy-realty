@@ -35,7 +35,7 @@ export default function LuxuryBanner() {
     <section className="relative isolate h-[80vh] min-h-[480px] w-full overflow-hidden">
       {/* Static background image — no scroll/zoom animation on this */}
       <Image
-        src="/images/luxury-residence.jpg"
+        src="/images/skyline-mumbai-2.jpg"
         alt="Aerial view of a luxury grand residence at dusk"
         fill
         priority

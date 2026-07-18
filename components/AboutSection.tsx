@@ -169,7 +169,7 @@ export default function AboutSection() {
         </div>
 
         {/* Stats row */}
-        <div
+        {/* <div
           data-stats-row
           className="mt-16 grid grid-cols-3 gap-6 border-t border-neutral-200 pt-10 sm:gap-10"
         >
@@ -186,7 +186,7 @@ export default function AboutSection() {
               </div>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );

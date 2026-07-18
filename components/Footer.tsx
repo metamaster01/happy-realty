@@ -23,11 +23,11 @@ const SOCIAL_LINKS = [
 ];
 
 const STRIP_IMAGES = [
-  "/images/footer-1.png",
-  "/images/footer-2.jpg",
-  "/images/footer-3.png",
+  "/images/parinee-west-3.jpg",
+  "/images/shraddha-2.avif",
   "/images/footer-4.png",
-  "/images/footer-5.png",
+  "/images/prop-sharadha.png",
+  "/images/shraddha.jpg",
 ];
 
 export default function Footer() {

@@ -10,12 +10,12 @@ import useMediaQuery from "@/lib/useMediaQuery";
  * Each item needs: an icon (lucide or swap for <Image>) and a display name.
  * ----------------------------------------------------------------------- */
 const LOGOS = [
-  { Icon: Building2, name: "ARIHANT" },
+  { Icon: "/images/parinee-logo.webp", name: "PARINEE PROPERTIES" },
   { Icon: Layers, name: "LODHA GROUP" },
   { Icon: Landmark, name: "GODREJ PROPERTIES" },
-  { Icon: Home, name: "RUSTOMJEE" },
+  { Icon: "/images/shraddha-logo.jpg", name: "SHRADDHA DEVELOPERS" },
   { Icon: Store, name: "MAHINDRA LIFESPACES" },
-  { Icon: Hexagon, name: "KALPATARU" },
+  { Icon: "/images/moraj-logo.png", name: "MORAJ GROUP" },
 ];
 
 export default function LogoMarquee() {
@@ -50,9 +50,18 @@ export default function LogoMarquee() {
     };
   }, [isMobile]);
 
-  const LogoItem = ({ Icon, name }: { Icon: typeof Building2; name: string }) => (
+  type Logo = {
+  Icon: string | typeof Building2;
+  name: string;
+};
+
+const LogoItem = ({ Icon, name }: Logo) => (
     <div className="flex shrink-0 items-center gap-3 px-10 sm:px-12">
-      <Icon className="h-7 w-7 text-neutral-400" strokeWidth={1.2} />
+      {typeof Icon === "string" ? (
+        <img src={Icon} alt={`${name} logo`} className="h-14 w-14 object-contain" />
+      ) : (
+        <Icon className="h-10 w-10 text-neutral-400" strokeWidth={1.2} />
+      )}
       <span className="font-display text-base tracking-widest text-neutral-500 sm:text-lg">
         {name}
       </span>
@@ -71,7 +80,11 @@ export default function LogoMarquee() {
             <div className="flex flex-col divide-y divide-neutral-100">
               {LOGOS.map(({ Icon, name }) => (
                 <div key={name} className="flex items-center gap-3 py-4">
-                  <Icon className="h-6 w-6 text-neutral-400" strokeWidth={1.2} />
+                  {typeof Icon === "string" ? (
+                    <img src={Icon} alt={`${name} logo`} className="h-14 w-14 object-contain" />
+                  ) : (
+                    <Icon className="h-14 w-14 text-neutral-400" strokeWidth={1.2} />
+                  )}
                   <span className="font-display text-base tracking-widest text-neutral-500">
                     {name}
                   </span>

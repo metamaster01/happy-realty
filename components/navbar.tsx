@@ -32,10 +32,8 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-40 transition-all duration-500 ${
-          scrolled
-            ? "bg-black/60 backdrop-blur-xl border-b border-white/40"
-            : "bg-transparent"
+        className={`fixed inset-x-0 top-0 z-40 transition-all duration-500 bg-blue-600/60 ${
+          scrolled ? "backdrop-blur-xl border-b border-white/40" : ""
         }`}
       >
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:h-[70px] sm:px-8 lg:px-10">

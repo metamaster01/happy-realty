@@ -81,7 +81,7 @@ function HeroDesktop() {
 
   return (
     /* Outer wrapper: sets the background and acts as the pin target */
-    <div ref={wrapRef} className="relative h-screen w-full overflow-hidden bg-[#7A1500]">
+    <div ref={wrapRef} className="relative h-screen w-full overflow-hidden bg-[#132f51]">
 
       {/* ── Top headline ─────────────────────────────────────────────── */}
       <div
@@ -106,7 +106,7 @@ function HeroDesktop() {
       >
         {/* Swap the <Image> for a <video> if you have a clip — see comment below */}
         <Image
-          src="/images/hero-property.png"
+          src="/images/footer-4.png"
           alt="A sleek contemporary residential property"
           fill
           priority

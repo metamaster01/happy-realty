@@ -22,7 +22,7 @@ export default function Page() {
       <PropertiesSection />
       <WorkSection />
       <ReviewsSection />
-      <ContactBanner />
+      {/* <ContactBanner /> */}
       <ContactSection />
       <Footer />
     </main>

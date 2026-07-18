@@ -11,28 +11,28 @@ gsap.registerPlugin(ScrollTrigger);
 
 const REVIEWS = [
   {
-    name: "Almond D. Dowson",
+    name: "Aniket S. Patil",
     role: "Customer",
     avatar: "/images/avatar-1.png",
     quote:
       "I was nervous about selling my property, but Julian handled everything — from staging advice to negotiations — with such confidence and expertise.",
   },
   {
-    name: "Julian T. Beaumont",
-    role: "Customer",
+    name: "Neha Shah",
+    role: "Property Owner",
     avatar: "/images/avatar-2.png",
     quote:
       "Selling my property was intimidating at first, but Julian's confidence and expertise — covering everything from staging tips to negotiations — put me at ease.",
   },
   {
-    name: "John Doe",
+    name: "Rohit Deshmukh",
     role: "Customer",
-    avatar: "/images/avatar-3.png",
+    avatar: "/images/avatar-5.png",
     quote:
       "I was apprehensive about the property sale process, but Julian took charge with skilled advice on staging and masterful negotiation techniques.",
   },
   {
-    name: "Mark Dowson",
+    name: "Priya Nair",
     role: "Customer",
     avatar: "/images/avatar-4.png",
     quote:
