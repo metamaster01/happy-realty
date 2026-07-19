@@ -15,28 +15,28 @@ const REVIEWS = [
     role: "Customer",
     avatar: "/images/avatar-1.png",
     quote:
-      "I was nervous about selling my property, but Julian handled everything — from staging advice to negotiations — with such confidence and expertise.",
+      "I was nervous about selling my property, but Happpy realty handled everything — from staging advice to negotiations — with such confidence and expertise.",
   },
   {
     name: "Neha Shah",
     role: "Property Owner",
     avatar: "/images/avatar-2.png",
     quote:
-      "Selling my property was intimidating at first, but Julian's confidence and expertise — covering everything from staging tips to negotiations — put me at ease.",
+      "Selling my property was intimidating at first, but Happpy realty's confidence and expertise — covering everything from staging tips to negotiations — put me at ease.",
   },
   {
     name: "Rohit Deshmukh",
     role: "Customer",
     avatar: "/images/avatar-5.png",
     quote:
-      "I was apprehensive about the property sale process, but Julian took charge with skilled advice on staging and masterful negotiation techniques.",
+      "I was apprehensive about the property sale process, but Happpy realty took charge with skilled advice on staging and masterful negotiation techniques.",
   },
   {
     name: "Priya Nair",
     role: "Customer",
     avatar: "/images/avatar-4.png",
     quote:
-      "What I thought would be a stressful property sale turned seamless thanks to Julian, who guided me expertly through staging and negotiations.",
+      "What I thought would be a stressful property sale turned seamless thanks to Happpy realty, who guided me expertly through staging and negotiations.",
   },
 ];
 
