@@ -87,7 +87,7 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 const TO_EMAIL = process.env.CONTACT_TO_EMAIL!;
-const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL ?? "Happy Realty <contact@happyrealty.com>";
+const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL ?? "Happy Realty <contact@happyrealty.in>";
 
 function esc(s: string) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

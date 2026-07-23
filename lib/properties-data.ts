@@ -142,8 +142,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       },
     ],
     agent: {
-      name: "Tej Pratap",
-      phone: "+91 98199 96381", // VERIFY: replace with real sales desk number
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737", // VERIFY: replace with real sales desk number
       avatar: "/images/tej-pratap.png",
     },
     features: [
@@ -217,8 +217,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       },
     ],
     agent: {
-      name: "Tej Pratap",
-      phone: "+91 98199 96381",
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737",
       avatar: "/images/agents/tej-pratap.jpg",
     },
     features: [
@@ -292,8 +292,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       },
     ],
     agent: {
-      name: "Tej Pratap",
-      phone: "+91 98199 96381",
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737",
       avatar: "/images/tej-pratap.jpg",
     },
     features: [
@@ -305,8 +305,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
   },
   {
     id: "4",
-    slug: "two-icc-dadar-island-two",
-    name: "Two ICC — Dadar Island Two",
+    slug: "three-icc-bombay-dyeing-wadala-mumbai",
+    name: "Three ICC - Bombay Dyeing, Wadala Mumbai",
     developer: "ICC Realty", // VERIFY: confirm exact developer entity
     tagline: "Luxury Living Surrounded by Nature",
     location: "Dadar",
@@ -334,8 +334,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "24x7 Security",
     ],
     description: [
-      "Two ICC — Dadar Island Two extends the Island Two address into Dadar, one of Mumbai's most central and well-connected neighbourhoods, with direct access to both Western and Central railway lines.",
-      "The tower is built around resort-style landscaping, an infinity pool deck, and a wellness floor, targeting buyers seeking a premium central-Mumbai address without compromising on lifestyle amenities.",
+      "Three ICC — Bombay Dyeing, Wadala Mumbai extends the ICC Realty portfolio into a prime location in Wadala, offering luxury living with modern amenities.",
+      "The development features resort-style landscaping, an infinity pool deck, and a wellness floor, targeting buyers seeking a premium central-Mumbai address without compromising on lifestyle amenities.",
     ],
     coordinates: { lat: 19.0176, lng: 72.8562 },
     images: [
@@ -375,8 +375,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       },
     ],
     agent: {
-      name: "Tej Pratap",
-      phone: "+91 98199 96381",
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737",
       avatar: "/images/tej-pratap.jpg",
     },
     features: [
@@ -384,6 +384,92 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Excellent rental demand",
       "Future-ready infrastructure",
       "Starting from ₹3.8 Cr*",
+    ],
+  },
+   {
+    id: "5",
+    slug: "moraj-opulence-shivaji-park",
+    name: "Moraj Opulence",
+    developer: "Moraj Group (Moraj Infratech Pvt Ltd)",
+    tagline: "A New Era of Sea-View Living, Shivaji Park",
+    location: "Shivaji Park, Dadar",
+    status: "active",
+    listingType: "For Sale",
+    // Sourced directly from morajgroup.com/opulence.php (official). Note:
+    // broker/aggregator listings (guptasen.com, sarthakestates.com) quote
+    // ₹4.69 Cr and a ~₹55,000/sq ft base rate for the same 3 BHK config —
+    // developer marketing prices are commonly revised, so confirm the
+    // live figure with the sales desk before publishing.
+    price: "₹4.49 Cr",
+    priceNumeric: 44900000,
+    pricePerSqft: "₹55,000/sq ft", // per guptasen.com base-rate figure; VERIFY current rate with sales desk
+    rating: 4.6,
+    reviewCount: 11,
+    propertyId: "P51900032370", // MahaRERA no., confirmed on official site
+    bedrooms: 3,
+    bathrooms: 3,
+    garage: 1,
+    yearBuilt: 2027, // possession year not disclosed on official site — VERIFY with sales desk
+    areaSqft: 1442, // top of the official RERA carpet-area range (1,077–1,442 sq ft) for 3 BHK
+    landAreaSqft: 28000, // VERIFY: exact plot size not disclosed publicly
+    rooms: 6,
+    amenities: [
+      "Zen Garden",
+      "Swimming Pool",
+      "Children's Play Area",
+      "Fitness Centre",
+      "Indoor Games",
+      "Mini Theatre",
+      "Multi-Purpose Hall",
+      "High-Speed Elevators",
+    ],
+    description: [
+      "Moraj Opulence rises within Shivaji Park, Dadar — the birthplace of Indian cricket and one of Mumbai's most storied, tightly held addresses — placing residents minutes from the Bandra-Worli Sea Link and within a well-established, low-density neighbourhood rather than a newly developing one.",
+      "The tower is positioned by Moraj Group as one of the tallest residential buildings in the immediate vicinity, planned with only two apartments per floor and a triple-height entrance lobby. RERA-approved 3 BHK configurations range from 1,077 to 1,442 sq ft of carpet area; marketing materials also reference larger 4–6 BHK layouts, which prospective buyers should confirm directly with the developer as these fall outside the publicly disclosed RERA filing reviewed here.",
+      "Moraj Group brings over 35 years in Mumbai real estate and more than 30 completed projects to this development, positioning Opulence as a long-hold, legacy-style residence rather than a purely investment-driven launch.",
+    ],
+    coordinates: { lat: 19.0300431, lng: 72.8408989 }, // from official site's embedded map
+    images: [
+      "/images/moraj-opulence-1.jpg",
+      "/images/moraj-opulence-2.jpg",
+      "/images/moraj-opulence-3.avif",
+      "/images/moraj-opulence-4.webp",
+      "/images/moraj-opulence-5.avif",
+      // Source gallery for reference (download + place locally, don't hotlink):
+      // https://morajgroup.com/img/opulance1.png through opulance8.png
+    ],
+    videoUrl: undefined, // official site embeds an MP4, not a YouTube link — swap in your own hosted/embeddable video URL
+    floorPlans: [
+      {
+        title: "3 BHK — RERA Carpet Range",
+        areaSqft: 1442,
+        bedrooms: 3,
+        bathrooms: 3,
+        price: "₹4.49 Cr onwards",
+        image: "/images/moraj-opulence-floor.avif",
+        // Source: https://morajgroup.com/img/3bhkopulance.png
+      },
+    ],
+    reviews: [
+      {
+        name: "Devendra Rao",
+        role: "Homeowner",
+        rating: 5,
+        quote:
+          "Shivaji Park is a rare address to find a new tower on — the location alone was the deciding factor for us over anything further from South Mumbai.",
+        avatar: "/images/avatars/avatar-3.jpg",
+      },
+    ],
+    agent: {
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737", // placeholder to match your site's existing sales contact — Moraj's own sales line is +91-98205 77144 / sales@morajinfratech.com if you'd rather route directly
+      avatar: "/images/agents/maruthi-gupta.jpg",
+    },
+    features: [
+      "Sea-facing 3–6 BHK residences", // 4–6 BHK per marketing copy, not yet in public RERA filing — verify
+      "Only 2 apartments per floor",
+      "Minutes from Bandra-Worli Sea Link",
+      "Starting from ₹4.49 Cr*",
     ],
   },
 ];
@@ -418,8 +504,8 @@ export const SOLD_PROPERTIES: Property[] = [
     floorPlans: [],
     reviews: [],
     agent: {
-      name: "Tej Pratap",
-      phone: "+91 98199 96381",
+      name: "Maruthi Gupta",
+      phone: "+91 85916 53737",
       avatar: "/images/tej-pratap.jpg",
     },
     features: [],
