@@ -2,14 +2,19 @@
 
 import { useRef, useLayoutEffect } from "react";
 import gsap from "gsap";
-import { Building2, Home, Layers, Landmark, Store, Hexagon } from "lucide-react";
+import { Building2, Home, Layers, Landmark, Store, Hexagon, type LucideIcon } from "lucide-react";
 import useMediaQuery from "@/lib/useMediaQuery";
 
 /* -----------------------------------------------------------------------
  * Replace the icon + name pairs below with your actual partner logos.
  * Each item needs: an icon (lucide or swap for <Image>) and a display name.
  * ----------------------------------------------------------------------- */
-const LOGOS = [
+type Logo = {
+  Icon: string | LucideIcon;
+  name: string;
+};
+
+const LOGOS: Logo[] = [
   { Icon: "/images/parinee-logo.webp", name: "PARINEE PROPERTIES" },
   { Icon: "/images/platinum-logo.png", name: "PLATINUM CORP." },
   { Icon: "/images/icc-logo.png", name: "Island City Centre" },
@@ -50,12 +55,7 @@ export default function LogoMarquee() {
     };
   }, [isMobile]);
 
-  type Logo = {
-  Icon: string | typeof Building2;
-  name: string;
-};
-
-const LogoItem = ({ Icon, name }: Logo) => (
+  const LogoItem = ({ Icon, name }: Logo) => (
     <div className="flex shrink-0 items-center gap-3 px-10 sm:px-12">
       {typeof Icon === "string" ? (
         <img src={Icon} alt={`${name} logo`} className="h-14 w-14 object-contain" />
