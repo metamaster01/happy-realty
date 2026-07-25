@@ -11,10 +11,10 @@ import useMediaQuery from "@/lib/useMediaQuery";
  * ----------------------------------------------------------------------- */
 const LOGOS = [
   { Icon: "/images/parinee-logo.webp", name: "PARINEE PROPERTIES" },
-  { Icon: Layers, name: "LODHA GROUP" },
-  { Icon: Landmark, name: "GODREJ PROPERTIES" },
+  { Icon: "/images/platinum-logo.png", name: "PLATINUM CORP." },
+  { Icon: "/images/icc-logo.png", name: "Island City Centre" },
   { Icon: "/images/shraddha-logo.jpg", name: "SHRADDHA DEVELOPERS" },
-  { Icon: Store, name: "MAHINDRA LIFESPACES" },
+  { Icon: "/images/bombay-dyeing-logo.jpg", name: "BOMBAY DYEING" },
   { Icon: "/images/moraj-logo.png", name: "MORAJ GROUP" },
 ];
 

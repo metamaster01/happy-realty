@@ -104,7 +104,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Parinee Andheri West sits at the heart of one of Mumbai's most connected western suburbs, minutes from the Andheri metro corridor, SV Road, and the upcoming coastal link. The tower is designed around double-height entrance lobbies, sky decks, and homes that open onto uninterrupted city views.",
       "Every residence is planned with efficient carpet-to-built ratios, cross ventilation, and premium modular fittings, aimed at buyers who want a full-service, low-maintenance lifestyle without leaving the western suburbs.",
     ],
-    coordinates: { lat: 19.1358, lng: 72.8266 },
+    coordinates: { lat: 19.134643482082065, lng: 72.83308347499148 },
     images: [
         "/images/parinee-west-2.jpg",
         "/images/parinee-west.jpg",
@@ -144,7 +144,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737", // VERIFY: replace with real sales desk number
-      avatar: "/images/tej-pratap.png",
+      avatar: "/images/agent.jpg",
     },
     features: [
       "Spacious 2, 3 & 4 BHK residences",
@@ -187,7 +187,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Shraddha Skyline is positioned in Borivali West's rapidly developing residential belt, close to National Park and the Western Express Highway, giving residents a rare mix of greenery and connectivity.",
       "The tower offers compact, efficiently laid out 2 & 3 BHK homes designed for first-time buyers and upgraders looking for a lifestyle community with full amenities at a relatively accessible price point for the western suburbs.",
     ],
-    coordinates: { lat: 19.2288, lng: 72.8567 },
+    coordinates: { lat: 19.22668358200916, lng: 72.85072427499396 },
     images: [
       "/images/shraddha.jpg",
       "/images/shraddha-2.avif",
@@ -219,7 +219,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737",
-      avatar: "/images/agents/tej-pratap.jpg",
+      avatar: "/images/agent.jpg",
     },
     features: [
       "Compact 2 & 3 BHK homes",
@@ -262,7 +262,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Moraj Maa Smriti is a low-density residential development in Khopoli, positioned as a second-home and weekend-retreat destination for Mumbai and Pune buyers, close to the Mumbai-Pune Expressway and the hill stations around Lonavala.",
       "Homes are laid out around a central green with a clubhouse, pool, and jogging track — built for buyers prioritizing open space and air quality over dense urban infrastructure.",
     ],
-    coordinates: { lat: 18.7873, lng: 73.3399 },
+    coordinates: { lat: 18.809471382340973, lng: 73.32860597498308 },
     images: [
       "/images/maa-smriti.jpg",
       "/images/prop-dadar-island.png",
@@ -294,7 +294,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737",
-      avatar: "/images/tej-pratap.jpg",
+      avatar: "/images/agent.jpg",
     },
     features: [
       "Low-density weekend-home township",
@@ -377,7 +377,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737",
-      avatar: "/images/tej-pratap.jpg",
+      avatar: "/images/agent.jpg",
     },
     features: [
       "Strategic growth corridor",
@@ -457,13 +457,13 @@ export const ACTIVE_PROPERTIES: Property[] = [
         rating: 5,
         quote:
           "Shivaji Park is a rare address to find a new tower on — the location alone was the deciding factor for us over anything further from South Mumbai.",
-        avatar: "/images/avatars/avatar-3.jpg",
+        avatar: "/images/avatar-3.png",
       },
     ],
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737", // placeholder to match your site's existing sales contact — Moraj's own sales line is +91-98205 77144 / sales@morajinfratech.com if you'd rather route directly
-      avatar: "/images/agents/maruthi-gupta.jpg",
+      avatar: "/images/agent.jpg",
     },
     features: [
       "Sea-facing 3–6 BHK residences", // 4–6 BHK per marketing copy, not yet in public RERA filing — verify
@@ -506,7 +506,7 @@ export const SOLD_PROPERTIES: Property[] = [
     agent: {
       name: "Maruthi Gupta",
       phone: "+91 85916 53737",
-      avatar: "/images/tej-pratap.jpg",
+      avatar: "/images/agent.jpg",
     },
     features: [],
   },

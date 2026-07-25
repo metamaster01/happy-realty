@@ -17,7 +17,7 @@ const USEFUL_LINKS = [
 
 const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://instagram.com" },
-  { label: "Whattsapp", href: "https://wa.me/917261133430" },
+  { label: "Whattsapp", href: "https://wa.me/918591653737" },
   { label: "Facebook", href: "https://facebook.com" },
   { label: "X", href: "https://x.com" },
 ];
@@ -87,10 +87,10 @@ export default function Footer() {
             sales.happyproptech@gmail.com
           </a>
           <a
-            href="tel:+917261133430"
+            href="tel:+918591653737"
             className="font-display mt-1 block text-lg tracking-wide text-white/90 transition-colors hover:text-orange-400"
           >
-            (+91) 72 611 3343
+            (+91) 85 916 53737
           </a>
         </div>
 
