@@ -839,7 +839,7 @@ function ActivePropertyCard({ prop }: { prop: Property }) {
 
         {/* Price overlay */}
         <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/75 via-black/20 to-transparent p-4">
-          <span className="font-display text-3xl text-white">{prop.price}</span>
+          <span className="font-display text-3xl text-white">{prop.price} Onwards</span>
           <span className="font-sans text-[10px] text-white/75">Value of Built Strategy</span>
         </div>
       </div>

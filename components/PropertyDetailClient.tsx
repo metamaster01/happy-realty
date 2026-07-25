@@ -73,7 +73,7 @@ export default function PropertyDetailClient({
         </div>
 
         <div className="text-left sm:text-right">
-          <p className="font-display text-3xl text-neutral-950">{property.price}</p>
+          <p className="font-display text-3xl text-neutral-950">{property.price} onwards</p>
           <p className="font-sans text-xs text-neutral-500">{property.pricePerSqft}</p>
         </div>
       </div>
@@ -222,7 +222,7 @@ export default function PropertyDetailClient({
                         <span>{fp.areaSqft.toLocaleString()} Sq Ft</span>
                         <span>{fp.bedrooms} bd</span>
                         <span>{fp.bathrooms} ba</span>
-                        <span className="font-semibold text-neutral-800">{fp.price}</span>
+                        <span className="font-semibold text-neutral-800">{fp.price} onwards</span>
                         <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
                       </span>
                     </summary>

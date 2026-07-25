@@ -16,9 +16,9 @@ const USEFUL_LINKS = [
 ];
 
 const SOCIAL_LINKS = [
-  { label: "Instagram", href: "https://instagram.com" },
+  { label: "Instagram", href: "https://www.instagram.com/happyrealty.in?igsh=MW9tZHA0c2VlajRxbw==" },
   { label: "Whattsapp", href: "https://wa.me/918591653737" },
-  { label: "Facebook", href: "https://facebook.com" },
+  { label: "Facebook", href: "https://www.facebook.com/p/Happy-Realty-61591467687536/?hr=1&wtsid=rdr_0LIpkbdeW7FOsMpMe" },
   { label: "X", href: "https://x.com" },
 ];
 

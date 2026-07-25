@@ -79,17 +79,17 @@ export const ACTIVE_PROPERTIES: Property[] = [
     location: "Andheri West",
     status: "active",
     listingType: "For Sale",
-    price: "₹2.4 Cr", // VERIFY: confirm current quoted price on listing site
-    priceNumeric: 24000000,
-    pricePerSqft: "₹28,500/sq ft", // VERIFY
+    price: "₹5 Cr", // VERIFY: confirm current quoted price on listing site
+    priceNumeric: 50000000,
+    pricePerSqft: "₹55,000/sq ft", // VERIFY
     rating: 4.6,
     reviewCount: 18,
-    propertyId: "P51800012345", // VERIFY: real MahaRERA number
+    propertyId: "P51800001904", // VERIFY: real MahaRERA number
     bedrooms: 3,
     bathrooms: 3,
     garage: 1,
-    yearBuilt: 2026, // VERIFY: possession year
-    areaSqft: 1180,
+    yearBuilt: 2018, // VERIFY: possession year
+    areaSqft: 12000,
     landAreaSqft: 32000, // VERIFY: total plot/land area
     rooms: 5,
     amenities: [
@@ -115,11 +115,11 @@ export const ACTIVE_PROPERTIES: Property[] = [
     videoUrl: "https://www.youtube.com/embed/AlUVFu0ZWI0?si=ZlymH0EVfdtJDe2e",
     floorPlans: [
       {
-        title: "3 BHK — Tower A",
+        title: "Office Lounge — Tower A",
         areaSqft: 1180,
         bedrooms: 3,
         bathrooms: 3,
-        price: "₹2.4 Cr",
+        price: "₹5 Cr",
         image: "/images/parinee-floor-plan.jpg",
       },
     ],
@@ -162,17 +162,17 @@ export const ACTIVE_PROPERTIES: Property[] = [
     location: "Borivali West",
     status: "active",
     listingType: "For Sale",
-    price: "₹1.65 Cr", // VERIFY
-    priceNumeric: 16500000,
+    price: "₹3.46 Cr", // VERIFY
+    priceNumeric: 34600000,
     pricePerSqft: "₹19,800/sq ft", // VERIFY
     rating: 4.5,
     reviewCount: 12,
-    propertyId: "P51700054321", // VERIFY
-    bedrooms: 2,
+    propertyId: "P51800053170", // VERIFY
+    bedrooms: 4,
     bathrooms: 2,
     garage: 1,
-    yearBuilt: 2027, // VERIFY: possession year
-    areaSqft: 830,
+    yearBuilt: 2016, // VERIFY: possession year
+    areaSqft: 2052,
     landAreaSqft: 21000, // VERIFY
     rooms: 4,
     amenities: [
@@ -182,6 +182,8 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Gymnasium",
       "24x7 Security",
       "EV Charging",
+      "AREA 756 – 2052 Sqft",
+      "FLOORS G+ 32 Storeys"
     ],
     description: [
       "Shraddha Skyline is positioned in Borivali West's rapidly developing residential belt, close to National Park and the Western Express Highway, giving residents a rare mix of greenery and connectivity.",
@@ -198,11 +200,11 @@ export const ACTIVE_PROPERTIES: Property[] = [
     videoUrl: "https://www.youtube.com/embed/z6LvJH2dxU8?si=qPSijm6jvj6iZaqn",
     floorPlans: [
       {
-        title: "2 BHK — Standard",
-        areaSqft: 830,
-        bedrooms: 2,
+        title: "4 BHK — Standard",
+        areaSqft: 2052,
+        bedrooms: 4,
         bathrooms: 2,
-        price: "₹1.65 Cr",
+        price: "₹3.46 Cr",
         image: "/images/shraddha-floor-plan.avif",
       },
     ],
@@ -228,81 +230,81 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Starting from ₹1.65 Cr*",
     ],
   },
-  {
-    id: "3",
-    slug: "moraj-maa-smriti-khopoli",
-    name: "Moraj Maa Smriti Khopoli",
-    developer: "Moraj Group", // VERIFY
-    tagline: "Weekend Homes Amid the Sahyadris",
-    location: "Khopoli",
-    status: "active",
-    listingType: "For Sale",
-    price: "₹42 Lakh", // VERIFY
-    priceNumeric: 4200000,
-    pricePerSqft: "₹6,200/sq ft", // VERIFY
-    rating: 4.3,
-    reviewCount: 9,
-    propertyId: "P52100098765", // VERIFY
-    bedrooms: 2,
-    bathrooms: 2,
-    garage: 1,
-    yearBuilt: 2018, // VERIFY
-    areaSqft: 680,
-    landAreaSqft: 45000, // VERIFY: township land parcel size
-    rooms: 3,
-    amenities: [
-      "Landscaped Gardens",
-      "Clubhouse",
-      "Swimming Pool",
-      "Jogging Track",
-      "24x7 Security",
-      "Power Backup",
-    ],
-    description: [
-      "Moraj Maa Smriti is a low-density residential development in Khopoli, positioned as a second-home and weekend-retreat destination for Mumbai and Pune buyers, close to the Mumbai-Pune Expressway and the hill stations around Lonavala.",
-      "Homes are laid out around a central green with a clubhouse, pool, and jogging track — built for buyers prioritizing open space and air quality over dense urban infrastructure.",
-    ],
-    coordinates: { lat: 18.809471382340973, lng: 73.32860597498308 },
-    images: [
-      "/images/maa-smriti.jpg",
-      "/images/prop-dadar-island.png",
-      "/images/maa-smriti-2.jpg",
-      "/images/maa-smriti-3.jpg",
-    //   "/images/properties/moraj-maa-smriti-khopoli/interior.jpg",
-    ],
-    videoUrl: "https://www.youtube.com/embed/9j7u08zs5hk?si=He2yeXMdjdxI8Uu1",
-    floorPlans: [
-      {
-        title: "Property layout and 2BHK unit plan",
-        areaSqft: 680,
-        bedrooms: 2,
-        bathrooms: 2,
-        price: "₹42 Lakh",
-        image: "/images/maa-smriti-floor-plan.avif",
-      },
-    ],
-    reviews: [
-      {
-        name: "Rohit Deshmukh",
-        role: "Investor",
-        rating: 4,
-        quote:
-          "Good option for a weekend home close to the expressway. Pricing is reasonable for the amenity set.",
-        avatar: "/images/avatar-5.png",
-      },
-    ],
-    agent: {
-      name: "Maruthi Gupta",
-      phone: "+91 85916 53737",
-      avatar: "/images/agent.jpg",
-    },
-    features: [
-      "Low-density weekend-home township",
-      "Near Mumbai–Pune Expressway",
-      "Clubhouse, pool & jogging track",
-      "Starting from ₹42 Lakh*",
-    ],
-  },
+  // {
+  //   id: "3",
+  //   slug: "moraj-maa-smriti-khopoli",
+  //   name: "Moraj Maa Smriti Khopoli",
+  //   developer: "Moraj Group", // VERIFY
+  //   tagline: "Weekend Homes Amid the Sahyadris",
+  //   location: "Khopoli",
+  //   status: "active",
+  //   listingType: "For Sale",
+  //   price: "₹25 Lakh", // VERIFY
+  //   priceNumeric: 2500000,
+  //   pricePerSqft: "₹6,200/sq ft", // VERIFY
+  //   rating: 4.3,
+  //   reviewCount: 9,
+  //   propertyId: "P52100098765", // VERIFY
+  //   bedrooms: 2,
+  //   bathrooms: 2,
+  //   garage: 1,
+  //   yearBuilt: 2018, // VERIFY
+  //   areaSqft: 680,
+  //   landAreaSqft: 45000, // VERIFY: township land parcel size
+  //   rooms: 3,
+  //   amenities: [
+  //     "Landscaped Gardens",
+  //     "Clubhouse",
+  //     "Swimming Pool",
+  //     "Jogging Track",
+  //     "24x7 Security",
+  //     "Power Backup",
+  //   ],
+  //   description: [
+  //     "Moraj Maa Smriti is a low-density residential development in Khopoli, positioned as a second-home and weekend-retreat destination for Mumbai and Pune buyers, close to the Mumbai-Pune Expressway and the hill stations around Lonavala.",
+  //     "Homes are laid out around a central green with a clubhouse, pool, and jogging track — built for buyers prioritizing open space and air quality over dense urban infrastructure.",
+  //   ],
+  //   coordinates: { lat: 18.809471382340973, lng: 73.32860597498308 },
+  //   images: [
+  //     "/images/maa-smriti.jpg",
+  //     "/images/prop-dadar-island.png",
+  //     "/images/maa-smriti-2.jpg",
+  //     "/images/maa-smriti-3.jpg",
+  //   //   "/images/properties/moraj-maa-smriti-khopoli/interior.jpg",
+  //   ],
+  //   videoUrl: "https://www.youtube.com/embed/9j7u08zs5hk?si=He2yeXMdjdxI8Uu1",
+  //   floorPlans: [
+  //     {
+  //       title: "Property layout and 2BHK unit plan",
+  //       areaSqft: 680,
+  //       bedrooms: 2,
+  //       bathrooms: 2,
+  //       price: "₹42 Lakh",
+  //       image: "/images/maa-smriti-floor-plan.avif",
+  //     },
+  //   ],
+  //   reviews: [
+  //     {
+  //       name: "Rohit Deshmukh",
+  //       role: "Investor",
+  //       rating: 4,
+  //       quote:
+  //         "Good option for a weekend home close to the expressway. Pricing is reasonable for the amenity set.",
+  //       avatar: "/images/avatar-5.png",
+  //     },
+  //   ],
+  //   agent: {
+  //     name: "Maruthi Gupta",
+  //     phone: "+91 85916 53737",
+  //     avatar: "/images/agent.jpg",
+  //   },
+  //   features: [
+  //     "Low-density weekend-home township",
+  //     "Near Mumbai–Pune Expressway",
+  //     "Clubhouse, pool & jogging track",
+  //     "Starting from ₹42 Lakh*",
+  //   ],
+  // },
   {
     id: "4",
     slug: "three-icc-bombay-dyeing-wadala-mumbai",
@@ -312,26 +314,34 @@ export const ACTIVE_PROPERTIES: Property[] = [
     location: "Dadar",
     status: "active",
     listingType: "For Sale",
-    price: "₹3.8 Cr", // VERIFY
-    priceNumeric: 38000000,
+    price: "₹7.5 Cr", // VERIFY
+    priceNumeric: 75000000,
     pricePerSqft: "₹34,000/sq ft", // VERIFY
     rating: 4.7,
     reviewCount: 21,
-    propertyId: "P51800076543", // VERIFY
+    propertyId: "PR1171012502563", // VERIFY
     bedrooms: 3,
     bathrooms: 3,
     garage: 2,
-    yearBuilt: 2023, // VERIFY
-    areaSqft: 1350,
-    landAreaSqft: 38000, // VERIFY
+    yearBuilt: 2022, // VERIFY
+    areaSqft: 2994,
+    landAreaSqft: 32004, // VERIFY
     rooms: 5,
     amenities: [
       "HVAC",
-      "Infinity Pool",
-      "Spa & Wellness Centre",
-      "Concierge",
-      "Valet Parking",
+      "24X7 Water Supply",
+      "Sewage Treatment Plant",
       "24x7 Security",
+      "1BHK, 2BHK & 4BHK Residences",
+      "Street Lighting",
+      "Internal Roads & Footpaths",
+      "Gymnasium",
+      "Spa & Wellness Center",
+      "Lap, Kids & Family Pools",
+
+
+      
+
     ],
     description: [
       "Three ICC — Bombay Dyeing, Wadala Mumbai extends the ICC Realty portfolio into a prime location in Wadala, offering luxury living with modern amenities.",
@@ -349,7 +359,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     floorPlans: [
       {
         title: "3 BHK — Tower Two",
-        areaSqft: 1350,
+        areaSqft: 2994,
         bedrooms: 3,
         bathrooms: 3,
         price: "₹3.8 Cr",
@@ -400,16 +410,16 @@ export const ACTIVE_PROPERTIES: Property[] = [
     // ₹4.69 Cr and a ~₹55,000/sq ft base rate for the same 3 BHK config —
     // developer marketing prices are commonly revised, so confirm the
     // live figure with the sales desk before publishing.
-    price: "₹4.49 Cr",
-    priceNumeric: 44900000,
+    price: "₹7.5 Cr",
+    priceNumeric: 75000000,
     pricePerSqft: "₹55,000/sq ft", // per guptasen.com base-rate figure; VERIFY current rate with sales desk
     rating: 4.6,
     reviewCount: 11,
     propertyId: "P51900032370", // MahaRERA no., confirmed on official site
     bedrooms: 3,
-    bathrooms: 3,
+    bathrooms: 2,
     garage: 1,
-    yearBuilt: 2027, // possession year not disclosed on official site — VERIFY with sales desk
+    yearBuilt: 2023, // possession year not disclosed on official site — VERIFY with sales desk
     areaSqft: 1442, // top of the official RERA carpet-area range (1,077–1,442 sq ft) for 3 BHK
     landAreaSqft: 28000, // VERIFY: exact plot size not disclosed publicly
     rooms: 6,
@@ -422,6 +432,11 @@ export const ACTIVE_PROPERTIES: Property[] = [
       "Mini Theatre",
       "Multi-Purpose Hall",
       "High-Speed Elevators",
+      "Grand Entrance Lobby",
+      "24x7 Security",
+      "Power Backup",
+      "Fire Safety Systems",
+      "Sewage Treatment Plant",
     ],
     description: [
       "Moraj Opulence rises within Shivaji Park, Dadar — the birthplace of Indian cricket and one of Mumbai's most storied, tightly held addresses — placing residents minutes from the Bandra-Worli Sea Link and within a well-established, low-density neighbourhood rather than a newly developing one.",
@@ -444,7 +459,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
         title: "3 BHK — RERA Carpet Range",
         areaSqft: 1442,
         bedrooms: 3,
-        bathrooms: 3,
+        bathrooms: 2,
         price: "₹4.49 Cr onwards",
         image: "/images/moraj-opulence-floor.avif",
         // Source: https://morajgroup.com/img/3bhkopulance.png
