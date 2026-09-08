@@ -143,7 +143,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     ],
     agent: {
       name: "Maruthi Gupta",
-      phone: "+91 85916 53737", // VERIFY: replace with real sales desk number
+      phone: "+91 9819996383", // VERIFY: replace with real sales desk number
       avatar: "/images/agent.jpg",
     },
     features: [
@@ -220,7 +220,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     ],
     agent: {
       name: "Maruthi Gupta",
-      phone: "+91 85916 53737",
+      phone: "+91 9819996383",
       avatar: "/images/agent.jpg",
     },
     features: [
@@ -386,7 +386,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     ],
     agent: {
       name: "Maruthi Gupta",
-      phone: "+91 85916 53737",
+      phone: "+91 9819996383",
       avatar: "/images/agent.jpg",
     },
     features: [
@@ -477,7 +477,7 @@ export const ACTIVE_PROPERTIES: Property[] = [
     ],
     agent: {
       name: "Maruthi Gupta",
-      phone: "+91 85916 53737", // placeholder to match your site's existing sales contact — Moraj's own sales line is +91-98205 77144 / sales@morajinfratech.com if you'd rather route directly
+      phone: "+91 9819996383", // placeholder to match your site's existing sales contact — Moraj's own sales line is +91-98205 77144 / sales@morajinfratech.com if you'd rather route directly
       avatar: "/images/agent.jpg",
     },
     features: [
@@ -520,7 +520,7 @@ export const SOLD_PROPERTIES: Property[] = [
     reviews: [],
     agent: {
       name: "Maruthi Gupta",
-      phone: "+91 85916 53737",
+      phone: "+91 9819996383",
       avatar: "/images/agent.jpg",
     },
     features: [],

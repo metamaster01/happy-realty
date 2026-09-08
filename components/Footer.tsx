@@ -17,7 +17,7 @@ const USEFUL_LINKS = [
 
 const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/happyrealty.in?igsh=MW9tZHA0c2VlajRxbw==" },
-  { label: "Whattsapp", href: "https://wa.me/918591653737" },
+  { label: "Whattsapp", href: "https://wa.me/919819996383" },
   { label: "Facebook", href: "https://www.facebook.com/p/Happy-Realty-61591467687536/?hr=1&wtsid=rdr_0LIpkbdeW7FOsMpMe" },
   { label: "X", href: "https://x.com" },
 ];
@@ -87,10 +87,10 @@ export default function Footer() {
             sales.happyproptech@gmail.com
           </a>
           <a
-            href="tel:+918591653737"
+            href="tel:+919819996383"
             className="font-display mt-1 block text-lg tracking-wide text-white/90 transition-colors hover:text-orange-400"
           >
-            (+91) 85 916 53737
+            (+91) 98199 96383
           </a>
         </div>
 

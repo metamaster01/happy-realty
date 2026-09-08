@@ -124,10 +124,10 @@ export default function ContactSection() {
               sales.happyproptech@gmail.com
             </a>
             <a
-              href="tel:+918591653737"
+              href="tel:+919819996383"
               className="font-display mt-1 block text-base tracking-wide text-emerald-950/80 hover:text-orange-600"
             >
-              +91 85916 53737
+              +91 98199 96383
             </a>
           </div>
         </div>
